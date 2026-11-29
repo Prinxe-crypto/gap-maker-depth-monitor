@@ -1,12 +1,12 @@
 # Daily Depth & Performance Report — 2026-11-29
 
-Generated at: 2026-11-29 06:42:34 UTC
+Generated at: 2026-11-29 06:44:40 UTC
 
 ## Summary (Last 24 hours)
 
-- New OPEN snapshots: **5**
+- New OPEN snapshots: **6**
 - New CLOSED trades: **6**
-- Snapshot statuses: FILLED: 3, SKIPPED_COST_EXCEEDED: 2
+- Snapshot statuses: FILLED: 4, SKIPPED_COST_EXCEEDED: 2
 
 - Total simulated profit: **$-1.13**
 - Win rate: **50.0%**
@@ -22,6 +22,7 @@ Generated at: 2026-11-29 06:42:34 UTC
 | BTC | 1 | 0 | 0 | 0 | 10.4 | 0.790 |
 | DOGE | 1 | 65 | 65 | 65 | 14.4 | 0.563 |
 | SOL | 1 | 4701 | 4701 | 4701 | 14.4 | 0.706 |
+| XRP | 1 | 2675 | 2675 | 2675 | 14.3 | 0.268 |
 
 ### Average combined VWAP by size  (cell = avg cost, filled/N)
 
@@ -31,6 +32,7 @@ Generated at: 2026-11-29 06:42:34 UTC
 | BTC | 1.00 (1/1) | 1.00 (1/1) | 1.00 (1/1) | 1.01 (1/1) | 1.06 (1/1) | - (0/1) |
 | DOGE | 0.72 (1/1) | 0.84 (1/1) | 0.94 (1/1) | - (0/1) | - (0/1) | - (0/1) |
 | SOL | 0.71 (1/1) | 0.72 (1/1) | 0.73 (1/1) | 0.74 (1/1) | 0.84 (1/1) | - (0/1) |
+| XRP | 0.04 (1/1) | 0.04 (1/1) | 0.05 (1/1) | 0.05 (1/1) | - (0/1) | - (0/1) |
 
 _A dash means no snapshot could fill that size on both legs. Dollars per leg is roughly size x price._
 
