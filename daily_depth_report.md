@@ -1,12 +1,12 @@
 # Daily Depth & Performance Report — 2026-11-29
 
-Generated at: 2026-11-29 00:44:39 UTC
+Generated at: 2026-11-29 00:46:41 UTC
 
 ## Summary (Last 24 hours)
 
-- New OPEN snapshots: **4**
+- New OPEN snapshots: **3**
 - New CLOSED trades: **5**
-- Snapshot statuses: FILLED: 3, SKIPPED_COST_EXCEEDED: 1
+- Snapshot statuses: FILLED: 2, SKIPPED_COST_EXCEEDED: 1
 
 - Total simulated profit: **$-1.54**
 - Win rate: **40.0%**
@@ -18,7 +18,7 @@ Generated at: 2026-11-29 00:44:39 UTC
 
 | Asset | N | Median max | Worst | Best | Avg mins into window | Logged cost |
 |-------|---|------------|-------|------|----------------------|-------------|
-| BNB | 2 | 5328 | 604 | 10053 | 14.4 | 0.755 |
+| BNB | 1 | 604 | 604 | 604 | 14.4 | 0.763 |
 | DOGE | 1 | 65 | 65 | 65 | 14.4 | 0.563 |
 | SOL | 1 | 4701 | 4701 | 4701 | 14.4 | 0.706 |
 
@@ -26,7 +26,7 @@ Generated at: 2026-11-29 00:44:39 UTC
 
 | Asset | 10 | 100 | 500 | 1,000 | 5,000 | 25,000 |
 |-------|---|---|---|---|---|---|
-| BNB | 0.13 (2/2) | 0.14 (2/2) | 0.27 (2/2) | 0.02 (1/2) | 0.12 (1/2) | - (0/2) |
+| BNB | 0.24 (1/1) | 0.25 (1/1) | 0.52 (1/1) | - (0/1) | - (0/1) | - (0/1) |
 | DOGE | 0.72 (1/1) | 0.84 (1/1) | 0.94 (1/1) | - (0/1) | - (0/1) | - (0/1) |
 | SOL | 0.71 (1/1) | 0.72 (1/1) | 0.73 (1/1) | 0.74 (1/1) | 0.84 (1/1) | - (0/1) |
 
