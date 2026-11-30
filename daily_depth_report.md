@@ -1,12 +1,12 @@
 # Daily Depth & Performance Report — 2026-11-30
 
-Generated at: 2026-11-30 02:42:38 UTC
+Generated at: 2026-11-30 02:44:47 UTC
 
 ## Summary (Last 24 hours)
 
-- New OPEN snapshots: **3**
+- New OPEN snapshots: **2**
 - New CLOSED trades: **3**
-- Snapshot statuses: FILLED: 3
+- Snapshot statuses: FILLED: 2
 
 - Total simulated profit: **$-1.53**
 - Win rate: **0.0%**
@@ -18,7 +18,6 @@ Generated at: 2026-11-30 02:42:38 UTC
 
 | Asset | N | Median max | Worst | Best | Avg mins into window | Logged cost |
 |-------|---|------------|-------|------|----------------------|-------------|
-| BNB | 1 | 9927 | 9927 | 9927 | 14.4 | 0.546 |
 | DOGE | 1 | 1143 | 1143 | 1143 | 14.4 | 0.715 |
 | XRP | 1 | 2675 | 2675 | 2675 | 14.3 | 0.268 |
 
@@ -26,7 +25,6 @@ Generated at: 2026-11-30 02:42:38 UTC
 
 | Asset | 10 | 100 | 500 | 1,000 | 5,000 | 25,000 |
 |-------|---|---|---|---|---|---|
-| BNB | 0.32 (1/1) | 0.33 (1/1) | 0.35 (1/1) | 0.38 (1/1) | 0.62 (1/1) | - (0/1) |
 | DOGE | 0.01 (1/1) | 0.01 (1/1) | 0.01 (1/1) | 0.16 (1/1) | - (0/1) | - (0/1) |
 | XRP | 0.04 (1/1) | 0.04 (1/1) | 0.05 (1/1) | 0.05 (1/1) | - (0/1) | - (0/1) |
 
