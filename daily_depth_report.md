@@ -1,25 +1,15 @@
 # Daily Depth & Performance Report — 2026-12-01
 
-Generated at: 2026-12-01 08:17:02 UTC
+Generated at: 2026-12-01 08:18:46 UTC
 
 ## Summary (Last 24 hours)
 
 - New OPEN snapshots: **0**
-- New CLOSED trades: **1**
-
-- Total simulated profit: **$-0.73**
-- Win rate: **0.0%**
-- Average entry cost: **$0.733**
+- New CLOSED trades: **0**
 
 ## Depth at Entry (valid snapshots only)
 
 _No valid (fresh, non-error) open snapshots in the last 24 hours._
-
-## Closed trades
-
-| Asset | Count | Win rate | Avg Profit | Total Profit |
-|-------|-------|----------|------------|--------------|
-| XRP | 1 | 0% | $-0.733 | $-0.73 |
 
 ## Closed trades by entry timing (all history)
 
