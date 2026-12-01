@@ -1,11 +1,12 @@
 # Daily Depth & Performance Report — 2026-12-01
 
-Generated at: 2026-12-01 14:44:47 UTC
+Generated at: 2026-12-01 14:46:47 UTC
 
 ## Summary (Last 24 hours)
 
-- New OPEN snapshots: **0**
+- New OPEN snapshots: **1**
 - New CLOSED trades: **0**
+- Snapshot statuses: STALE_SNAPSHOT: 1
 
 ## Depth at Entry (valid snapshots only)
 
