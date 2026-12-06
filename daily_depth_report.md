@@ -1,6 +1,6 @@
-# Daily Depth & Performance Report — 2026-12-05
+# Daily Depth & Performance Report — 2026-12-06
 
-Generated at: 2026-12-05 23:58:42 UTC
+Generated at: 2026-12-06 00:00:49 UTC
 
 ## Summary (Last 24 hours)
 
