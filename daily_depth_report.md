@@ -1,16 +1,16 @@
 # Daily Depth & Performance Report — 2026-12-08
 
-Generated at: 2026-12-08 08:48:57 UTC
+Generated at: 2026-12-08 08:50:48 UTC
 
 ## Summary (Last 24 hours)
 
 - New OPEN snapshots: **3**
-- New CLOSED trades: **5**
+- New CLOSED trades: **4**
 - Snapshot statuses: STALE_SNAPSHOT: 3
 
-- Total simulated profit: **$-1.15**
-- Win rate: **40.0%**
-- Average entry cost: **$0.631**
+- Total simulated profit: **$-1.39**
+- Win rate: **25.0%**
+- Average entry cost: **$0.597**
 
 ## Depth at Entry (valid snapshots only)
 
@@ -21,7 +21,7 @@ _No valid (fresh, non-error) open snapshots in the last 24 hours._
 | Asset | Count | Win rate | Avg Profit | Total Profit |
 |-------|-------|----------|------------|--------------|
 | BTC | 1 | 0% | $-0.478 | $-0.48 |
-| ETH | 2 | 50% | $-0.096 | $-0.19 |
+| ETH | 1 | 0% | $-0.428 | $-0.43 |
 | SOL | 1 | 0% | $-0.733 | $-0.73 |
 | XRP | 1 | 100% | $0.250 | $0.25 |
 
