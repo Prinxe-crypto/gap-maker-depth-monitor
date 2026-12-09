@@ -1,16 +1,16 @@
 # Daily Depth & Performance Report — 2026-12-09
 
-Generated at: 2026-12-09 11:44:48 UTC
+Generated at: 2026-12-09 11:46:47 UTC
 
 ## Summary (Last 24 hours)
 
-- New OPEN snapshots: **4**
-- New CLOSED trades: **4**
-- Snapshot statuses: SKIPPED_INSUFFICIENT_DEPTH: 3, SKIPPED_COST_EXCEEDED: 1
+- New OPEN snapshots: **3**
+- New CLOSED trades: **3**
+- Snapshot statuses: SKIPPED_INSUFFICIENT_DEPTH: 2, SKIPPED_COST_EXCEEDED: 1
 
-- Total simulated profit: **$1.24**
+- Total simulated profit: **$0.95**
 - Win rate: **100.0%**
-- Average entry cost: **$0.690**
+- Average entry cost: **$0.684**
 
 ## Depth at Entry (valid snapshots only)
 
@@ -19,7 +19,6 @@ Generated at: 2026-12-09 11:44:48 UTC
 | Asset | N | Median max | Worst | Best | Avg mins into window | Logged cost |
 |-------|---|------------|-------|------|----------------------|-------------|
 | BNB | 1 | 0 | 0 | 0 | 14.4 | 0.714 |
-| BTC | 1 | 0 | 0 | 0 | 14.4 | 0.710 |
 | ETH | 1 | 0 | 0 | 0 | 14.4 | 0.776 |
 | XRP | 1 | 0 | 0 | 0 | 14.4 | 0.561 |
 
@@ -28,7 +27,6 @@ Generated at: 2026-12-09 11:44:48 UTC
 | Asset | 10 | 100 | 500 | 1,000 | 5,000 | 25,000 |
 |-------|---|---|---|---|---|---|
 | BNB | 0.99 (1/1) | 0.99 (1/1) | - (0/1) | - (0/1) | - (0/1) | - (0/1) |
-| BTC | - (0/1) | - (0/1) | - (0/1) | - (0/1) | - (0/1) | - (0/1) |
 | ETH | - (0/1) | - (0/1) | - (0/1) | - (0/1) | - (0/1) | - (0/1) |
 | XRP | 1.01 (1/1) | - (0/1) | - (0/1) | - (0/1) | - (0/1) | - (0/1) |
 
@@ -39,7 +37,6 @@ _A dash means no snapshot could fill that size on both legs. Dollars per leg is 
 | Asset | Count | Win rate | Avg Profit | Total Profit |
 |-------|-------|----------|------------|--------------|
 | BNB | 1 | 100% | $0.286 | $0.29 |
-| BTC | 1 | 100% | $0.290 | $0.29 |
 | ETH | 1 | 100% | $0.224 | $0.22 |
 | XRP | 1 | 100% | $0.439 | $0.44 |
 
