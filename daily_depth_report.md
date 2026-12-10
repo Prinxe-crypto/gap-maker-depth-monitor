@@ -1,16 +1,16 @@
 # Daily Depth & Performance Report — 2026-12-10
 
-Generated at: 2026-12-10 10:04:52 UTC
+Generated at: 2026-12-10 10:06:44 UTC
 
 ## Summary (Last 24 hours)
 
 - New OPEN snapshots: **11**
-- New CLOSED trades: **3**
+- New CLOSED trades: **11**
 - Snapshot statuses: STALE_SNAPSHOT: 10, FILLED: 1
 
-- Total simulated profit: **$-1.15**
-- Win rate: **33.3%**
-- Average entry cost: **$0.716**
+- Total simulated profit: **$-1.72**
+- Win rate: **45.5%**
+- Average entry cost: **$0.611**
 
 ## Depth at Entry (valid snapshots only)
 
@@ -32,8 +32,14 @@ _A dash means no snapshot could fill that size on both legs. Dollars per leg is 
 
 | Asset | Count | Win rate | Avg Profit | Total Profit |
 |-------|-------|----------|------------|--------------|
-| BTC | 1 | 0% | $-0.770 | $-0.77 |
-| XRP | 2 | 50% | $-0.188 | $-0.38 |
+| BNB | 1 | 100% | $0.290 | $0.29 |
+| BTC | 2 | 50% | $-0.175 | $-0.35 |
+| DOGE | 1 | 0% | $-0.356 | $-0.36 |
+| ETH | 1 | 100% | $0.338 | $0.34 |
+| HYPE | 1 | 0% | $-0.457 | $-0.46 |
+| SOL | 1 | 100% | $0.252 | $0.25 |
+| XRP | 3 | 33% | $-0.225 | $-0.68 |
+| ZEC | 1 | 0% | $-0.759 | $-0.76 |
 
 ## Closed trades by entry timing (all history)
 
@@ -42,4 +48,4 @@ _A dash means no snapshot could fill that size on both legs. Dollars per leg is 
 | 0-3 min | 0 | - | - | - | - |
 | 3-7 min | 8 | 100% | $0.697 | $0.303 | $2.42 |
 | 7-11 min | 18 | 100% | $0.715 | $0.285 | $5.13 |
-| 11-15 min | 294 | 50% | $0.592 | $-0.089 | $-26.08 |
+| 11-15 min | 301 | 50% | $0.591 | $-0.086 | $-25.89 |
