@@ -1,12 +1,12 @@
 # Daily Depth & Performance Report — 2026-12-10
 
-Generated at: 2026-12-10 22:14:50 UTC
+Generated at: 2026-12-10 22:16:51 UTC
 
 ## Summary (Last 24 hours)
 
-- New OPEN snapshots: **11**
+- New OPEN snapshots: **10**
 - New CLOSED trades: **11**
-- Snapshot statuses: STALE_SNAPSHOT: 9, FILLED: 2
+- Snapshot statuses: STALE_SNAPSHOT: 8, FILLED: 2
 
 - Total simulated profit: **$-0.24**
 - Win rate: **54.5%**
