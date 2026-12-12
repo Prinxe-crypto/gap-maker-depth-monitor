@@ -1,6 +1,6 @@
 # Daily Depth & Performance Report — 2026-12-12
 
-Generated at: 2026-12-12 03:18:46 UTC
+Generated at: 2026-12-12 03:20:46 UTC
 
 ## Summary (Last 24 hours)
 
@@ -42,4 +42,4 @@ _A dash means no snapshot could fill that size on both legs. Dollars per leg is 
 | 0-3 min | 0 | - | - | - | - |
 | 3-7 min | 8 | 100% | $0.697 | $0.303 | $2.42 |
 | 7-11 min | 18 | 100% | $0.715 | $0.285 | $5.13 |
-| 11-15 min | 306 | 51% | $0.592 | $-0.082 | $-25.04 |
+| 11-15 min | 305 | 51% | $0.592 | $-0.083 | $-25.41 |
