@@ -1,12 +1,12 @@
 # Daily Depth & Performance Report — 2026-12-12
 
-Generated at: 2026-12-12 21:12:56 UTC
+Generated at: 2026-12-12 21:14:42 UTC
 
 ## Summary (Last 24 hours)
 
-- New OPEN snapshots: **3**
+- New OPEN snapshots: **4**
 - New CLOSED trades: **6**
-- Snapshot statuses: SKIPPED_COST_EXCEEDED: 2, FILLED: 1
+- Snapshot statuses: SKIPPED_COST_EXCEEDED: 3, FILLED: 1
 
 - Total simulated profit: **$0.25**
 - Win rate: **66.7%**
@@ -20,6 +20,7 @@ Generated at: 2026-12-12 21:12:56 UTC
 |-------|---|------------|-------|------|----------------------|-------------|
 | BNB | 1 | 159 | 159 | 159 | 13.3 | 0.717 |
 | BTC | 1 | 0 | 0 | 0 | 14.4 | 0.631 |
+| ETH | 1 | 0 | 0 | 0 | 14.3 | 0.637 |
 | HYPE | 1 | 0 | 0 | 0 | 14.4 | 0.394 |
 
 ### Average combined VWAP by size  (cell = avg cost, filled/N)
@@ -28,6 +29,7 @@ Generated at: 2026-12-12 21:12:56 UTC
 |-------|---|---|---|---|---|---|
 | BNB | 0.73 (1/1) | 0.74 (1/1) | 0.97 (1/1) | - (0/1) | - (0/1) | - (0/1) |
 | BTC | 0.89 (1/1) | 0.89 (1/1) | 0.89 (1/1) | 0.90 (1/1) | - (0/1) | - (0/1) |
+| ETH | 0.95 (1/1) | 0.96 (1/1) | 0.99 (1/1) | - (0/1) | - (0/1) | - (0/1) |
 | HYPE | 0.84 (1/1) | 0.85 (1/1) | 0.89 (1/1) | 1.05 (1/1) | - (0/1) | - (0/1) |
 
 _A dash means no snapshot could fill that size on both legs. Dollars per leg is roughly size x price._
