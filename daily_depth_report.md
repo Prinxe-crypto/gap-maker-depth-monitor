@@ -1,12 +1,12 @@
 # Daily Depth & Performance Report — 2026-12-12
 
-Generated at: 2026-12-12 04:56:41 UTC
+Generated at: 2026-12-12 04:58:40 UTC
 
 ## Summary (Last 24 hours)
 
-- New OPEN snapshots: **3**
+- New OPEN snapshots: **4**
 - New CLOSED trades: **4**
-- Snapshot statuses: SKIPPED_COST_EXCEEDED: 2, STALE_SNAPSHOT: 1
+- Snapshot statuses: SKIPPED_COST_EXCEEDED: 2, STALE_SNAPSHOT: 1, FILLED: 1
 
 - Total simulated profit: **$1.57**
 - Win rate: **100.0%**
@@ -18,6 +18,7 @@ Generated at: 2026-12-12 04:56:41 UTC
 
 | Asset | N | Median max | Worst | Best | Avg mins into window | Logged cost |
 |-------|---|------------|-------|------|----------------------|-------------|
+| BNB | 1 | 159 | 159 | 159 | 13.3 | 0.717 |
 | BTC | 1 | 0 | 0 | 0 | 14.4 | 0.631 |
 | HYPE | 1 | 0 | 0 | 0 | 14.4 | 0.394 |
 
@@ -25,6 +26,7 @@ Generated at: 2026-12-12 04:56:41 UTC
 
 | Asset | 10 | 100 | 500 | 1,000 | 5,000 | 25,000 |
 |-------|---|---|---|---|---|---|
+| BNB | 0.73 (1/1) | 0.74 (1/1) | 0.97 (1/1) | - (0/1) | - (0/1) | - (0/1) |
 | BTC | 0.89 (1/1) | 0.89 (1/1) | 0.89 (1/1) | 0.90 (1/1) | - (0/1) | - (0/1) |
 | HYPE | 0.84 (1/1) | 0.85 (1/1) | 0.89 (1/1) | 1.05 (1/1) | - (0/1) | - (0/1) |
 
