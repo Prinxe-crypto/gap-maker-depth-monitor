@@ -1,16 +1,16 @@
 # Daily Depth & Performance Report — 2026-12-12
 
-Generated at: 2026-12-12 20:36:38 UTC
+Generated at: 2026-12-12 20:38:43 UTC
 
 ## Summary (Last 24 hours)
 
 - New OPEN snapshots: **3**
-- New CLOSED trades: **7**
+- New CLOSED trades: **6**
 - Snapshot statuses: SKIPPED_COST_EXCEEDED: 2, FILLED: 1
 
-- Total simulated profit: **$0.47**
-- Win rate: **71.4%**
-- Average entry cost: **$0.647**
+- Total simulated profit: **$0.25**
+- Win rate: **66.7%**
+- Average entry cost: **$0.626**
 
 ## Depth at Entry (valid snapshots only)
 
@@ -40,7 +40,6 @@ _A dash means no snapshot could fill that size on both legs. Dollars per leg is 
 | BTC | 2 | 100% | $0.369 | $0.74 |
 | ETH | 1 | 0% | $-0.657 | $-0.66 |
 | HYPE | 2 | 100% | $0.441 | $0.88 |
-| XRP | 1 | 100% | $0.223 | $0.22 |
 
 ## Closed trades by entry timing (all history)
 
