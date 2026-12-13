@@ -1,12 +1,12 @@
 # Daily Depth & Performance Report — 2026-12-13
 
-Generated at: 2026-12-13 09:42:41 UTC
+Generated at: 2026-12-13 09:44:49 UTC
 
 ## Summary (Last 24 hours)
 
-- New OPEN snapshots: **3**
+- New OPEN snapshots: **4**
 - New CLOSED trades: **5**
-- Snapshot statuses: SKIPPED_COST_EXCEEDED: 1, FILLED: 1, STALE_SNAPSHOT: 1
+- Snapshot statuses: FILLED: 2, SKIPPED_COST_EXCEEDED: 1, STALE_SNAPSHOT: 1
 
 - Total simulated profit: **$0.58**
 - Win rate: **80.0%**
@@ -19,14 +19,14 @@ Generated at: 2026-12-13 09:42:41 UTC
 | Asset | N | Median max | Worst | Best | Avg mins into window | Logged cost |
 |-------|---|------------|-------|------|----------------------|-------------|
 | DOGE | 1 | 143 | 143 | 143 | 14.4 | 0.770 |
-| ETH | 1 | 0 | 0 | 0 | 14.3 | 0.637 |
+| ETH | 2 | 1404 | 0 | 2809 | 14.3 | 0.482 |
 
 ### Average combined VWAP by size  (cell = avg cost, filled/N)
 
 | Asset | 10 | 100 | 500 | 1,000 | 5,000 | 25,000 |
 |-------|---|---|---|---|---|---|
 | DOGE | 0.62 (1/1) | 0.70 (1/1) | 1.04 (1/1) | - (0/1) | - (0/1) | - (0/1) |
-| ETH | 0.95 (1/1) | 0.96 (1/1) | 0.99 (1/1) | - (0/1) | - (0/1) | - (0/1) |
+| ETH | 0.48 (2/2) | 0.49 (2/2) | 0.53 (2/2) | 0.36 (1/2) | - (0/2) | - (0/2) |
 
 _A dash means no snapshot could fill that size on both legs. Dollars per leg is roughly size x price._
 
