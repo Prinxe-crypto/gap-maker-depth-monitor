@@ -1,12 +1,12 @@
 # Daily Depth & Performance Report — 2026-12-13
 
-Generated at: 2026-12-13 03:12:47 UTC
+Generated at: 2026-12-13 03:14:48 UTC
 
 ## Summary (Last 24 hours)
 
-- New OPEN snapshots: **6**
+- New OPEN snapshots: **5**
 - New CLOSED trades: **9**
-- Snapshot statuses: SKIPPED_COST_EXCEEDED: 3, FILLED: 2, STALE_SNAPSHOT: 1
+- Snapshot statuses: SKIPPED_COST_EXCEEDED: 2, FILLED: 2, STALE_SNAPSHOT: 1
 
 - Total simulated profit: **$1.21**
 - Win rate: **77.8%**
@@ -19,7 +19,6 @@ Generated at: 2026-12-13 03:12:47 UTC
 | Asset | N | Median max | Worst | Best | Avg mins into window | Logged cost |
 |-------|---|------------|-------|------|----------------------|-------------|
 | BNB | 1 | 159 | 159 | 159 | 13.3 | 0.717 |
-| BTC | 1 | 0 | 0 | 0 | 14.4 | 0.631 |
 | DOGE | 1 | 143 | 143 | 143 | 14.4 | 0.770 |
 | ETH | 1 | 0 | 0 | 0 | 14.3 | 0.637 |
 | HYPE | 1 | 0 | 0 | 0 | 14.4 | 0.394 |
@@ -29,7 +28,6 @@ Generated at: 2026-12-13 03:12:47 UTC
 | Asset | 10 | 100 | 500 | 1,000 | 5,000 | 25,000 |
 |-------|---|---|---|---|---|---|
 | BNB | 0.73 (1/1) | 0.74 (1/1) | 0.97 (1/1) | - (0/1) | - (0/1) | - (0/1) |
-| BTC | 0.89 (1/1) | 0.89 (1/1) | 0.89 (1/1) | 0.90 (1/1) | - (0/1) | - (0/1) |
 | DOGE | 0.62 (1/1) | 0.70 (1/1) | 1.04 (1/1) | - (0/1) | - (0/1) | - (0/1) |
 | ETH | 0.95 (1/1) | 0.96 (1/1) | 0.99 (1/1) | - (0/1) | - (0/1) | - (0/1) |
 | HYPE | 0.84 (1/1) | 0.85 (1/1) | 0.89 (1/1) | 1.05 (1/1) | - (0/1) | - (0/1) |
