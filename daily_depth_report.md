@@ -1,12 +1,12 @@
 # Daily Depth & Performance Report — 2026-12-14
 
-Generated at: 2026-12-14 14:28:44 UTC
+Generated at: 2026-12-14 14:30:46 UTC
 
 ## Summary (Last 24 hours)
 
-- New OPEN snapshots: **35**
+- New OPEN snapshots: **34**
 - New CLOSED trades: **28**
-- Snapshot statuses: FILLED: 17, STALE_SNAPSHOT: 10, SKIPPED_COST_EXCEEDED: 8
+- Snapshot statuses: FILLED: 17, STALE_SNAPSHOT: 10, SKIPPED_COST_EXCEEDED: 7
 
 - Total simulated profit: **$7.93**
 - Win rate: **100.0%**
@@ -24,7 +24,7 @@ Generated at: 2026-12-14 14:28:44 UTC
 | ETH | 3 | 2660 | 766 | 2678 | 5.0 | 0.712 |
 | HYPE | 3 | 624 | 107 | 852 | 9.5 | 0.716 |
 | SOL | 2 | 1195 | 0 | 2390 | 4.9 | 0.755 |
-| XRP | 3 | 20 | 0 | 28 | 9.0 | 0.757 |
+| XRP | 2 | 10 | 0 | 20 | 6.9 | 0.750 |
 | ZEC | 1 | 165 | 165 | 165 | 9.4 | 0.790 |
 
 ### Average combined VWAP by size  (cell = avg cost, filled/N)
@@ -37,7 +37,7 @@ Generated at: 2026-12-14 14:28:44 UTC
 | ETH | 0.74 (3/3) | 0.74 (3/3) | 0.75 (3/3) | 0.77 (3/3) | 0.93 (3/3) | 1.23 (3/3) |
 | HYPE | 0.69 (3/3) | 0.71 (3/3) | 0.75 (2/3) | 0.86 (2/3) | 1.07 (2/3) | - (0/3) |
 | SOL | 0.77 (2/2) | 0.78 (2/2) | 0.78 (2/2) | 0.79 (2/2) | 1.01 (2/2) | 1.39 (2/2) |
-| XRP | 0.82 (3/3) | 0.88 (3/3) | 0.94 (3/3) | 0.96 (2/3) | 1.21 (2/3) | 1.46 (2/3) |
+| XRP | 0.85 (2/2) | 0.87 (2/2) | 0.89 (2/2) | 0.96 (2/2) | 1.21 (2/2) | 1.46 (2/2) |
 | ZEC | 0.70 (1/1) | 0.72 (1/1) | - (0/1) | - (0/1) | - (0/1) | - (0/1) |
 
 _A dash means no snapshot could fill that size on both legs. Dollars per leg is roughly size x price._
