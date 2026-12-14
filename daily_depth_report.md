@@ -1,12 +1,12 @@
 # Daily Depth & Performance Report — 2026-12-14
 
-Generated at: 2026-12-14 06:40:49 UTC
+Generated at: 2026-12-14 06:42:45 UTC
 
 ## Summary (Last 24 hours)
 
-- New OPEN snapshots: **26**
+- New OPEN snapshots: **28**
 - New CLOSED trades: **14**
-- Snapshot statuses: FILLED: 13, STALE_SNAPSHOT: 7, SKIPPED_COST_EXCEEDED: 6
+- Snapshot statuses: FILLED: 13, STALE_SNAPSHOT: 9, SKIPPED_COST_EXCEEDED: 6
 
 - Total simulated profit: **$3.14**
 - Win rate: **85.7%**
@@ -57,6 +57,6 @@ _A dash means no snapshot could fill that size on both legs. Dollars per leg is 
 | Entry time in window | Trades | Win rate | Avg cost | Avg profit | Total profit |
 |----------------------|--------|----------|----------|------------|--------------|
 | 0-3 min | 0 | - | - | - | - |
-| 3-7 min | 14 | 100% | $0.716 | $0.284 | $3.98 |
+| 3-7 min | 12 | 100% | $0.707 | $0.293 | $3.52 |
 | 7-11 min | 18 | 100% | $0.715 | $0.285 | $5.13 |
 | 11-15 min | 320 | 52% | $0.593 | $-0.071 | $-22.66 |
