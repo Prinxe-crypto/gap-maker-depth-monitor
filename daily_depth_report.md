@@ -1,12 +1,12 @@
 # Daily Depth & Performance Report — 2026-12-14
 
-Generated at: 2026-12-14 06:10:57 UTC
+Generated at: 2026-12-14 06:12:53 UTC
 
 ## Summary (Last 24 hours)
 
-- New OPEN snapshots: **5**
+- New OPEN snapshots: **6**
 - New CLOSED trades: **6**
-- Snapshot statuses: SKIPPED_COST_EXCEEDED: 3, FILLED: 2
+- Snapshot statuses: FILLED: 3, SKIPPED_COST_EXCEEDED: 3
 
 - Total simulated profit: **$1.08**
 - Win rate: **66.7%**
@@ -21,6 +21,7 @@ Generated at: 2026-12-14 06:10:57 UTC
 | BNB | 2 | 60 | 0 | 121 | 13.8 | 0.476 |
 | BTC | 1 | 0 | 0 | 0 | 14.4 | 0.540 |
 | ETH | 1 | 2809 | 2809 | 2809 | 14.3 | 0.327 |
+| HYPE | 1 | 107 | 107 | 107 | 12.5 | 0.796 |
 | XRP | 1 | 28 | 28 | 28 | 13.4 | 0.772 |
 
 ### Average combined VWAP by size  (cell = avg cost, filled/N)
@@ -30,6 +31,7 @@ Generated at: 2026-12-14 06:10:57 UTC
 | BNB | 0.84 (2/2) | 0.88 (2/2) | 0.98 (2/2) | 1.16 (1/2) | - (0/2) | - (0/2) |
 | BTC | 1.00 (1/1) | 1.00 (1/1) | 1.00 (1/1) | 1.00 (1/1) | 1.01 (1/1) | 1.02 (1/1) |
 | ETH | 0.01 (1/1) | 0.01 (1/1) | 0.06 (1/1) | 0.36 (1/1) | - (0/1) | - (0/1) |
+| HYPE | 0.76 (1/1) | 0.80 (1/1) | - (0/1) | - (0/1) | - (0/1) | - (0/1) |
 | XRP | 0.77 (1/1) | 0.91 (1/1) | 1.04 (1/1) | - (0/1) | - (0/1) | - (0/1) |
 
 _A dash means no snapshot could fill that size on both legs. Dollars per leg is roughly size x price._
