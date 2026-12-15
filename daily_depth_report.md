@@ -1,16 +1,16 @@
 # Daily Depth & Performance Report — 2026-12-15
 
-Generated at: 2026-12-15 06:38:46 UTC
+Generated at: 2026-12-15 06:40:53 UTC
 
 ## Summary (Last 24 hours)
 
-- New OPEN snapshots: **12**
-- New CLOSED trades: **24**
-- Snapshot statuses: FILLED: 5, SKIPPED_COST_EXCEEDED: 3, STALE_SNAPSHOT: 3, SKIPPED_INSUFFICIENT_DEPTH: 1
+- New OPEN snapshots: **11**
+- New CLOSED trades: **18**
+- Snapshot statuses: FILLED: 5, STALE_SNAPSHOT: 3, SKIPPED_COST_EXCEEDED: 2, SKIPPED_INSUFFICIENT_DEPTH: 1
 
-- Total simulated profit: **$5.77**
-- Win rate: **95.8%**
-- Average entry cost: **$0.718**
+- Total simulated profit: **$4.16**
+- Win rate: **94.4%**
+- Average entry cost: **$0.714**
 
 ## Depth at Entry (valid snapshots only)
 
@@ -23,7 +23,6 @@ Generated at: 2026-12-15 06:38:46 UTC
 | DOGE | 2 | 118 | 0 | 235 | 10.4 | 0.708 |
 | ETH | 1 | 2678 | 2678 | 2678 | 9.4 | 0.700 |
 | SOL | 1 | 0 | 0 | 0 | 7.4 | 0.761 |
-| XRP | 1 | 0 | 0 | 0 | 10.4 | 0.739 |
 | ZEC | 1 | 165 | 165 | 165 | 9.4 | 0.790 |
 
 ### Average combined VWAP by size  (cell = avg cost, filled/N)
@@ -35,7 +34,6 @@ Generated at: 2026-12-15 06:38:46 UTC
 | DOGE | 0.77 (1/2) | 0.78 (1/2) | 0.84 (1/2) | 0.91 (1/2) | 1.16 (1/2) | 1.41 (1/2) |
 | ETH | 0.74 (1/1) | 0.74 (1/1) | 0.74 (1/1) | 0.75 (1/1) | 0.89 (1/1) | 1.23 (1/1) |
 | SOL | 0.81 (1/1) | 0.82 (1/1) | 0.83 (1/1) | 0.84 (1/1) | 1.05 (1/1) | 1.45 (1/1) |
-| XRP | 0.91 (1/1) | 0.91 (1/1) | 0.92 (1/1) | 0.94 (1/1) | 1.25 (1/1) | 1.50 (1/1) |
 | ZEC | 0.70 (1/1) | 0.72 (1/1) | - (0/1) | - (0/1) | - (0/1) | - (0/1) |
 
 _A dash means no snapshot could fill that size on both legs. Dollars per leg is roughly size x price._
@@ -44,13 +42,13 @@ _A dash means no snapshot could fill that size on both legs. Dollars per leg is 
 
 | Asset | Count | Win rate | Avg Profit | Total Profit |
 |-------|-------|----------|------------|--------------|
-| BNB | 4 | 75% | $0.114 | $0.46 |
-| BTC | 5 | 100% | $0.257 | $1.29 |
+| BNB | 3 | 67% | $0.062 | $0.19 |
+| BTC | 4 | 100% | $0.266 | $1.06 |
 | DOGE | 3 | 100% | $0.263 | $0.79 |
-| ETH | 3 | 100% | $0.288 | $0.87 |
-| HYPE | 2 | 100% | $0.324 | $0.65 |
-| SOL | 3 | 100% | $0.259 | $0.78 |
-| XRP | 3 | 100% | $0.246 | $0.74 |
+| ETH | 2 | 100% | $0.283 | $0.57 |
+| HYPE | 1 | 100% | $0.352 | $0.35 |
+| SOL | 2 | 100% | $0.245 | $0.49 |
+| XRP | 2 | 100% | $0.250 | $0.50 |
 | ZEC | 1 | 100% | $0.209 | $0.21 |
 
 ## Closed trades by entry timing (all history)
