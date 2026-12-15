@@ -1,16 +1,16 @@
 # Daily Depth & Performance Report — 2026-12-15
 
-Generated at: 2026-12-15 06:44:51 UTC
+Generated at: 2026-12-15 06:46:41 UTC
 
 ## Summary (Last 24 hours)
 
-- New OPEN snapshots: **9**
-- New CLOSED trades: **18**
-- Snapshot statuses: FILLED: 5, SKIPPED_COST_EXCEEDED: 2, STALE_SNAPSHOT: 1, SKIPPED_INSUFFICIENT_DEPTH: 1
+- New OPEN snapshots: **8**
+- New CLOSED trades: **15**
+- Snapshot statuses: FILLED: 5, SKIPPED_COST_EXCEEDED: 2, SKIPPED_INSUFFICIENT_DEPTH: 1
 
-- Total simulated profit: **$4.16**
-- Win rate: **94.4%**
-- Average entry cost: **$0.714**
+- Total simulated profit: **$3.43**
+- Win rate: **93.3%**
+- Average entry cost: **$0.705**
 
 ## Depth at Entry (valid snapshots only)
 
@@ -43,12 +43,12 @@ _A dash means no snapshot could fill that size on both legs. Dollars per leg is 
 | Asset | Count | Win rate | Avg Profit | Total Profit |
 |-------|-------|----------|------------|--------------|
 | BNB | 3 | 67% | $0.062 | $0.19 |
-| BTC | 4 | 100% | $0.266 | $1.06 |
+| BTC | 3 | 100% | $0.280 | $0.84 |
 | DOGE | 3 | 100% | $0.263 | $0.79 |
-| ETH | 2 | 100% | $0.283 | $0.57 |
+| ETH | 1 | 100% | $0.300 | $0.30 |
 | HYPE | 1 | 100% | $0.352 | $0.35 |
 | SOL | 2 | 100% | $0.245 | $0.49 |
-| XRP | 2 | 100% | $0.250 | $0.50 |
+| XRP | 1 | 100% | $0.261 | $0.26 |
 | ZEC | 1 | 100% | $0.209 | $0.21 |
 
 ## Closed trades by entry timing (all history)
