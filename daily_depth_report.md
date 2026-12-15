@@ -1,6 +1,6 @@
 # Daily Depth & Performance Report — 2026-12-15
 
-Generated at: 2026-12-15 16:16:54 UTC
+Generated at: 2026-12-15 16:18:53 UTC
 
 ## Summary (Last 24 hours)
 
@@ -8,9 +8,9 @@ Generated at: 2026-12-15 16:16:54 UTC
 - New CLOSED trades: **7**
 - Snapshot statuses: STALE_SNAPSHOT: 4, FILLED: 3, SKIPPED_INSUFFICIENT_DEPTH: 1
 
-- Total simulated profit: **$1.68**
-- Win rate: **85.7%**
-- Average entry cost: **$0.617**
+- Total simulated profit: **$2.26**
+- Win rate: **100.0%**
+- Average entry cost: **$0.676**
 
 ## Depth at Entry (valid snapshots only)
 
@@ -36,15 +36,16 @@ _A dash means no snapshot could fill that size on both legs. Dollars per leg is 
 
 | Asset | Count | Win rate | Avg Profit | Total Profit |
 |-------|-------|----------|------------|--------------|
-| BNB | 2 | 50% | $-0.011 | $-0.02 |
+| BNB | 1 | 100% | $0.319 | $0.32 |
 | BTC | 4 | 100% | $0.336 | $1.35 |
 | DOGE | 1 | 100% | $0.356 | $0.36 |
+| ETH | 1 | 100% | $0.243 | $0.24 |
 
 ## Closed trades by entry timing (all history)
 
 | Entry time in window | Trades | Win rate | Avg cost | Avg profit | Total profit |
 |----------------------|--------|----------|----------|------------|--------------|
 | 0-3 min | 6 | 100% | $0.740 | $0.260 | $1.56 |
-| 3-7 min | 16 | 100% | $0.718 | $0.282 | $4.52 |
+| 3-7 min | 17 | 100% | $0.720 | $0.280 | $4.76 |
 | 7-11 min | 27 | 100% | $0.717 | $0.283 | $7.65 |
 | 11-15 min | 323 | 52% | $0.592 | $-0.069 | $-22.33 |
