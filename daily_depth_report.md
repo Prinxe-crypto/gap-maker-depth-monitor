@@ -1,12 +1,12 @@
 # Daily Depth & Performance Report — 2026-12-16
 
-Generated at: 2026-12-16 16:02:45 UTC
+Generated at: 2026-12-16 16:04:46 UTC
 
 ## Summary (Last 24 hours)
 
-- New OPEN snapshots: **7**
+- New OPEN snapshots: **6**
 - New CLOSED trades: **6**
-- Snapshot statuses: STALE_SNAPSHOT: 5, FILLED: 2
+- Snapshot statuses: STALE_SNAPSHOT: 5, FILLED: 1
 
 - Total simulated profit: **$0.92**
 - Win rate: **83.3%**
@@ -18,14 +18,12 @@ Generated at: 2026-12-16 16:02:45 UTC
 
 | Asset | N | Median max | Worst | Best | Avg mins into window | Logged cost |
 |-------|---|------------|-------|------|----------------------|-------------|
-| BTC | 1 | 1835 | 1835 | 1835 | 4.4 | 0.685 |
 | ETH | 1 | 163 | 163 | 163 | 4.4 | 0.757 |
 
 ### Average combined VWAP by size  (cell = avg cost, filled/N)
 
 | Asset | 10 | 100 | 500 | 1,000 | 5,000 | 25,000 |
 |-------|---|---|---|---|---|---|
-| BTC | 0.71 (1/1) | 0.72 (1/1) | 0.72 (1/1) | 0.73 (1/1) | 0.94 (1/1) | - (0/1) |
 | ETH | 0.79 (1/1) | 0.80 (1/1) | 0.86 (1/1) | 0.96 (1/1) | - (0/1) | - (0/1) |
 
 _A dash means no snapshot could fill that size on both legs. Dollars per leg is roughly size x price._
