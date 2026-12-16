@@ -1,38 +1,26 @@
 # Daily Depth & Performance Report — 2026-12-16
 
-Generated at: 2026-12-16 16:04:46 UTC
+Generated at: 2026-12-16 16:06:54 UTC
 
 ## Summary (Last 24 hours)
 
-- New OPEN snapshots: **6**
-- New CLOSED trades: **6**
-- Snapshot statuses: STALE_SNAPSHOT: 5, FILLED: 1
+- New OPEN snapshots: **4**
+- New CLOSED trades: **5**
+- Snapshot statuses: STALE_SNAPSHOT: 4
 
-- Total simulated profit: **$0.92**
-- Win rate: **83.3%**
-- Average entry cost: **$0.680**
+- Total simulated profit: **$0.51**
+- Win rate: **80.0%**
+- Average entry cost: **$0.698**
 
 ## Depth at Entry (valid snapshots only)
 
-### Max size with combined VWAP <= $0.80 (contracts per leg)
-
-| Asset | N | Median max | Worst | Best | Avg mins into window | Logged cost |
-|-------|---|------------|-------|------|----------------------|-------------|
-| ETH | 1 | 163 | 163 | 163 | 4.4 | 0.757 |
-
-### Average combined VWAP by size  (cell = avg cost, filled/N)
-
-| Asset | 10 | 100 | 500 | 1,000 | 5,000 | 25,000 |
-|-------|---|---|---|---|---|---|
-| ETH | 0.79 (1/1) | 0.80 (1/1) | 0.86 (1/1) | 0.96 (1/1) | - (0/1) | - (0/1) |
-
-_A dash means no snapshot could fill that size on both legs. Dollars per leg is roughly size x price._
+_No valid (fresh, non-error) open snapshots in the last 24 hours._
 
 ## Closed trades
 
 | Asset | Count | Win rate | Avg Profit | Total Profit |
 |-------|-------|----------|------------|--------------|
-| BTC | 3 | 100% | $0.376 | $1.13 |
+| BTC | 2 | 100% | $0.360 | $0.72 |
 | ETH | 2 | 50% | $-0.217 | $-0.43 |
 | SOL | 1 | 100% | $0.225 | $0.22 |
 
