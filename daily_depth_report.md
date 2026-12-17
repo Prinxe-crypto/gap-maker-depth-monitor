@@ -1,12 +1,12 @@
 # Daily Depth & Performance Report — 2026-12-17
 
-Generated at: 2026-12-17 12:12:45 UTC
+Generated at: 2026-12-17 12:14:50 UTC
 
 ## Summary (Last 24 hours)
 
-- New OPEN snapshots: **9**
+- New OPEN snapshots: **10**
 - New CLOSED trades: **9**
-- Snapshot statuses: STALE_SNAPSHOT: 8, SKIPPED_COST_EXCEEDED: 1
+- Snapshot statuses: STALE_SNAPSHOT: 8, SKIPPED_COST_EXCEEDED: 1, FILLED: 1
 
 - Total simulated profit: **$0.88**
 - Win rate: **77.8%**
@@ -18,12 +18,14 @@ Generated at: 2026-12-17 12:12:45 UTC
 
 | Asset | N | Median max | Worst | Best | Avg mins into window | Logged cost |
 |-------|---|------------|-------|------|----------------------|-------------|
+| DOGE | 1 | 546 | 546 | 546 | 14.4 | 0.722 |
 | XRP | 1 | 0 | 0 | 0 | 13.5 | 0.740 |
 
 ### Average combined VWAP by size  (cell = avg cost, filled/N)
 
 | Asset | 10 | 100 | 500 | 1,000 | 5,000 | 25,000 |
 |-------|---|---|---|---|---|---|
+| DOGE | 0.44 (1/1) | 0.49 (1/1) | 0.78 (1/1) | - (0/1) | - (0/1) | - (0/1) |
 | XRP | 0.87 (1/1) | 0.88 (1/1) | 1.00 (1/1) | 1.20 (1/1) | - (0/1) | - (0/1) |
 
 _A dash means no snapshot could fill that size on both legs. Dollars per leg is roughly size x price._
